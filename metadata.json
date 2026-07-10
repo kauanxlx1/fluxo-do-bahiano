@@ -1,0 +1,6 @@
+{
+  "name": "Fluxo do Bahiano",
+  "description": "Sistema inteligente de controle financeiro pessoal com relatórios, gráficos e insights automatizados.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
